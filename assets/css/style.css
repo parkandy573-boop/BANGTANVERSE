@@ -1,0 +1,2590 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos principales */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #100D1D;
+    color: #F5F0FF;
+}
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+.header {
+    background: linear-gradient(135deg, #24163D, #43246B);
+    padding: 25px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo h1 {
+    color: #D8B4FE;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+.logo p {
+    color: #C4B5FD;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+/* Buscador */
+
+.search-container {
+    display: flex;
+    gap: 10px;
+}
+
+.search-container input {
+    padding: 12px;
+    border: 1px solid #8062A8;
+    border-radius: 8px;
+    background-color: #211936;
+    color: white;
+    width: 260px;
+}
+
+.search-container button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #A78BFA;
+    color: #190F2D;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* =========================================
+   DISTRIBUCIÓN PRINCIPAL
+========================================= */
+
+.main-container {
+    display: flex;
+    min-height: 75vh;
+}
+
+/* Menú lateral */
+
+.sidebar {
+    width: 230px;
+    flex-shrink: 0;
+    background-color: #19142A;
+    padding: 30px 20px;
+}
+
+.sidebar h2 {
+    color: #C4B5FD;
+    margin-bottom: 25px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar a {
+    color: #E9D5FF;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #382552;
+    color: white;
+}
+
+/* Contenido */
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+.welcome {
+    background: linear-gradient(120deg, #38215D, #65429A);
+    padding: 45px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+}
+
+.welcome-label {
+    color: #DDD6FE;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.welcome h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.welcome p:last-child {
+    line-height: 1.7;
+}
+
+/* =========================================
+   TARJETAS DESTACADAS Y CATÁLOGO
+========================================= */
+
+.featured h2 {
+    margin-bottom: 20px;
+    color: #D8B4FE;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.featured-card {
+    background-color: #211936;
+    border: 1px solid #493366;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.featured-card:hover {
+    transform: translateY(-5px);
+    border-color: #A78BFA;
+}
+
+.featured-card h3 {
+    color: #D8B4FE;
+    margin-bottom: 12px;
+}
+
+.featured-card p {
+    color: #D1C5E4;
+    line-height: 1.5;
+}
+
+/* Imágenes del catálogo */
+
+.catalog-image {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    margin: 0 auto 18px;
+    border-radius: 12px;
+    background-color: #171329;
+}
+
+.featured-card .catalog-image {
+    transition: transform 0.3s ease;
+}
+
+.featured-card:hover .catalog-image {
+    transform: scale(1.04);
+}
+
+.catalog-image.image-error {
+    object-fit: contain;
+    opacity: 0.5;
+}
+
+/* Enlaces de las tarjetas */
+
+.catalog-card-link {
+    display: block;
+    height: 100%;
+    color: inherit;
+    text-decoration: none;
+}
+
+.catalog-card-link .featured-card {
+    height: 100%;
+    cursor: pointer;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.catalog-card-link:hover .featured-card {
+    transform: translateY(-5px);
+}
+
+.catalog-card-link:focus-visible {
+    outline: 2px solid #A78BFA;
+    outline-offset: 4px;
+    border-radius: 12px;
+}
+
+/* =========================================
+   PIE DE PÁGINA
+========================================= */
+
+.footer {
+    background-color: #19142A;
+    text-align: center;
+    padding: 20px;
+    color: #B9A9D1;
+    font-size: 13px;
+}
+
+/* =========================================
+   FICHAS INDIVIDUALES - BANGTANVERSE
+========================================= */
+
+/* Contenedor general */
+
+.detail-container {
+    width: min(1100px, 92%);
+    margin: 45px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Enlace para regresar */
+
+.detail-back {
+    width: fit-content;
+    display: inline-block;
+    padding: 11px 18px;
+    background: #211936;
+    border: 1px solid #493366;
+    border-radius: 10px;
+    color: #D8B4FE;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.detail-back:hover {
+    background: #382552;
+    color: white;
+}
+
+/* Ficha principal */
+
+.detail-card {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 32px;
+    align-items: center;
+    padding: 32px;
+    background: linear-gradient(135deg, #241936, #35204F);
+    border: 1px solid #62458A;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    margin: 0;
+}
+
+.detail-image-container {
+    width: 100%;
+    background: #171329;
+    border: 1px solid #493366;
+    border-radius: 16px;
+    padding: 12px;
+    overflow: hidden;
+}
+
+.detail-image {
+    width: 100%;
+    height: 300px;
+    display: block;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.detail-information {
+    min-width: 0;
+}
+
+.detail-information h1 {
+    font-size: 38px;
+    color: #F3E8FF;
+    margin: 8px 0 12px;
+}
+
+.detail-type {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #68449A;
+    color: #FFFFFF;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.detail-year {
+    color: #C4B5FD;
+    margin-bottom: 20px;
+}
+
+/* Descripción */
+
+.detail-description {
+    background: rgba(15, 10, 29, 0.45);
+    border: 1px solid #594477;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.detail-description h2 {
+    color: #D8B4FE;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.detail-description p {
+    color: #E2D8F0;
+    line-height: 1.8;
+}
+
+/* Secciones de información */
+
+.detail-section {
+    width: 100%;
+    padding: 28px;
+    background: #19142A;
+    border: 1px solid #493366;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+    margin: 0;
+}
+
+.detail-section > h2 {
+    color: #E9D5FF;
+    font-size: 22px;
+    margin-bottom: 22px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #594477;
+}
+
+/* Datos personales */
+
+.detail-data-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.detail-data-item {
+    min-width: 0;
+    padding: 20px;
+    background: linear-gradient(145deg, #29203D, #211936);
+    border: 1px solid #493366;
+    border-radius: 13px;
+}
+
+.detail-data-item strong {
+    display: block;
+    color: #BFA5E8;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.detail-data-item p {
+    color: #F5F0FF;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Biografía */
+
+.detail-biography {
+    padding: 24px;
+    background: linear-gradient(145deg, #29203D, #211936);
+    border: 1px solid #493366;
+    border-left: 4px solid #A78BFA;
+    border-radius: 13px;
+}
+
+.detail-biography p {
+    color: #DED3EF;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.detail-biography p:last-child {
+    margin-bottom: 0;
+}
+
+/* Discografía y colaboraciones */
+
+.detail-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.detail-list-item {
+    min-width: 0;
+    padding: 22px;
+    background: linear-gradient(145deg, #29203D, #211936);
+    border: 1px solid #493366;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.detail-list-item:hover {
+    border-color: #A78BFA;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.detail-list-item h3 {
+    color: #E9D5FF;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.detail-list-item p {
+    color: #D1C5E4;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.detail-list-item strong {
+    color: #C4B5FD;
+}
+
+.detail-item-description p {
+    margin-top: 12px;
+}
+
+/* Lista de canciones */
+
+.detail-tracklist {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.detail-track {
+    display: grid;
+    grid-template-columns: 35px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 18px;
+    background: #29203D;
+    border: 1px solid #493366;
+    border-radius: 11px;
+}
+
+.track-number {
+    color: #C4B5FD;
+    font-weight: bold;
+}
+
+.detail-track strong {
+    color: #F5F0FF;
+}
+
+.track-duration {
+    color: #B9A9D1;
+    font-size: 13px;
+}
+
+/* =========================================
+   FICHAS INFORMATIVAS TEMÁTICAS
+========================================= */
+
+.ficha-seccion {
+    margin-top: 35px;
+}
+
+.ficha-tematica {
+    padding: 24px;
+    border: 1px solid rgba(173, 132, 224, 0.18);
+    background: linear-gradient(
+        145deg,
+        rgba(66, 43, 99, 0.35),
+        rgba(27, 21, 44, 0.85)
+    );
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.ficha-tematica:hover {
+    transform: translateY(-5px);
+    border-color: #9668D1;
+}
+
+.ficha-numero {
+    display: block;
+    color: #B99BE8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 13px;
+}
+
+.ficha-tematica h3,
+.ficha-etapa h3 {
+    margin-bottom: 12px;
+}
+
+.ficha-tematica h4 {
+    color: #C5A7ED;
+    margin-bottom: 10px;
+}
+
+.ficha-tematica p,
+.ficha-etapa p {
+    line-height: 1.7;
+}
+
+.ficha-etapas {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.ficha-etapa {
+    padding: 24px;
+    border-left: 4px solid #9668D1;
+}
+
+.ficha-periodo {
+    display: inline-block;
+    color: #C5A7ED;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.ficha-etapa p {
+    margin-bottom: 10px;
+}
+
+.ficha-cierre {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.ficha-cierre h2 {
+    margin: 15px 0;
+}
+
+.ficha-cierre .ficha-boton {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* =========================================
+   LÍNEA DEL TIEMPO - BANGTANVERSE
+========================================= */
+
+.timeline-intro {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 30px 0 45px;
+}
+
+.timeline-stat {
+    padding: 22px;
+    text-align: center;
+    border: 1px solid rgba(173, 132, 224, 0.2);
+    border-radius: 14px;
+    background: linear-gradient(
+        145deg,
+        rgba(66, 43, 99, 0.4),
+        rgba(27, 21, 44, 0.9)
+    );
+}
+
+.timeline-stat strong {
+    display: block;
+    color: #C5A7ED;
+    font-size: 30px;
+    margin-bottom: 7px;
+}
+
+.timeline-stat span {
+    color: #D6C9E8;
+    font-size: 13px;
+}
+
+.timeline-section {
+    margin-top: 35px;
+}
+
+.timeline-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.timeline-heading > span {
+    color: #B99BE8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.timeline-heading h2 {
+    margin: 12px 0;
+}
+
+.timeline-heading p {
+    line-height: 1.7;
+}
+
+/* Estructura principal */
+
+.timeline {
+    position: relative;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 3px;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        to bottom,
+        #6C42A0,
+        #B99BE8,
+        #6C42A0
+    );
+}
+
+/* Acontecimientos */
+
+.timeline-item {
+    position: relative;
+    width: 50%;
+    padding: 0 38px 45px 0;
+    box-sizing: border-box;
+}
+
+.timeline-item:nth-child(even) {
+    margin-left: 50%;
+    padding: 0 0 45px 38px;
+}
+
+/* Marcadores */
+
+.timeline-marker {
+    position: absolute;
+    top: 22px;
+    right: -17px;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #875BC0;
+    border: 4px solid #211638;
+    box-shadow: 0 0 0 2px #B99BE8;
+    z-index: 2;
+}
+
+.timeline-marker span {
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.timeline-item:nth-child(even) .timeline-marker {
+    right: auto;
+    left: -17px;
+}
+
+/* Tarjetas */
+
+.timeline-card {
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(173, 132, 224, 0.2);
+    background: linear-gradient(
+        145deg,
+        rgba(66, 43, 99, 0.4),
+        rgba(27, 21, 44, 0.95)
+    );
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.timeline-card:hover {
+    transform: translateY(-4px);
+    border-color: #9668D1;
+}
+
+.timeline-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.timeline-category {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background: rgba(153, 112, 207, 0.2);
+    color: #D0B7F1;
+}
+
+.timeline-category.debut {
+    color: #D6B8FF;
+}
+
+.timeline-category.musica {
+    color: #BCA9FF;
+}
+
+.timeline-category.logro {
+    color: #F0C9FF;
+}
+
+.timeline-category.etapa {
+    color: #C4C8FF;
+}
+
+.timeline-category.regreso {
+    color: #F5C7E8;
+}
+
+.timeline-year {
+    color: #C5A7ED;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.timeline-date {
+    color: #B99BE8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 17px 0 9px;
+}
+
+.timeline-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.timeline-description,
+.timeline-detail p {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.timeline-detail {
+    margin-top: 18px;
+    padding: 15px;
+    border-radius: 9px;
+    background: rgba(153, 112, 207, 0.1);
+    border-left: 3px solid #9668D1;
+}
+
+.timeline-detail strong {
+    display: block;
+    color: #C5A7ED;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.timeline-detail p {
+    margin: 0;
+}
+
+/* Cierre */
+
+.timeline-closing {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.timeline-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #7045A5, #9668D1);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.timeline-link:hover {
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   GALERÍA MULTIMEDIA - BANGTANVERSE
+========================================= */
+
+/* Portada de bienvenida */
+
+.galeria-portada {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    overflow: hidden;
+    margin: 30px 0 40px;
+    padding: 42px;
+    min-height: 310px;
+
+    background:
+        radial-gradient(circle at 90% 10%, #62418C 0%, transparent 35%),
+        linear-gradient(135deg, #211936, #171329);
+
+    border: 1px solid #63458A;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.20);
+}
+
+.galeria-portada-contenido {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+    width: 100%;
+}
+
+.galeria-etiqueta {
+    display: inline-block;
+    color: #D8B4FE;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    padding: 8px 13px;
+    background: rgba(153, 112, 207, 0.16);
+    border: 1px solid rgba(173, 132, 224, 0.3);
+    border-radius: 20px;
+}
+
+.galeria-portada h2 {
+    color: #D8B4FE;
+    font-size: 15px;
+    letter-spacing: 4px;
+    margin: 22px 0 12px;
+}
+
+.galeria-portada h3 {
+    color: #FFFFFF;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.galeria-portada-contenido > p {
+    color: #D1C5DF;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 620px;
+}
+
+/* Estadísticas de la portada */
+
+.galeria-portada-datos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 28px;
+}
+
+.galeria-dato {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.galeria-dato strong {
+    color: #D8B4FE;
+    font-size: 25px;
+}
+
+.galeria-dato span {
+    color: #BFAFD0;
+    font-size: 12px;
+}
+
+/* Categorías de la portada */
+
+.galeria-portada-categorias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 25px;
+}
+
+.galeria-portada-categorias span {
+    padding: 8px 12px;
+    color: #E9D5FF;
+    background: #382552;
+    border: 1px solid #594078;
+    border-radius: 20px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Decoración */
+
+.galeria-portada-decoracion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    min-width: 180px;
+    color: #D8B4FE;
+    text-align: center;
+}
+
+.galeria-portada-decoracion span {
+    font-size: 65px;
+    opacity: 0.8;
+}
+
+.galeria-portada-decoracion p {
+    color: #D8B4FE;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* Contenedor de la galería */
+
+.galeria-contenedor {
+    width: 100%;
+    min-width: 0;
+    margin-top: 25px;
+}
+
+/* Encabezado de la colección */
+
+.galeria-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #493366;
+}
+
+.galeria-encabezado h2 {
+    color: #E9D5FF;
+    font-size: 25px;
+    margin-top: 8px;
+}
+
+.galeria-encabezado p {
+    color: #B99BE8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#galeria-contador {
+    color: #D8B4FE;
+    background: #382552;
+    border: 1px solid #594078;
+    border-radius: 20px;
+    padding: 9px 15px;
+    font-size: 12px;
+}
+
+/* Secciones de categorías */
+
+.galeria-seccion {
+    margin-top: 35px;
+    padding: 28px;
+    background: linear-gradient(145deg, #211936, #19142A);
+    border: 1px solid #493366;
+    border-radius: 18px;
+}
+
+.galeria-seccion-encabezado {
+    margin-bottom: 25px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #493366;
+}
+
+.galeria-seccion-encabezado h2 {
+    color: #D8B4FE;
+    font-size: 22px;
+    letter-spacing: 1px;
+    margin-bottom: 9px;
+}
+
+.galeria-seccion-encabezado p {
+    color: #C4B5D8;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Cuadrícula de fotografías */
+
+.galeria-seccion-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+/* Tarjetas */
+
+.galeria-tarjeta {
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    background-color: #171329;
+    border: 1px solid #493366;
+    border-radius: 13px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.galeria-tarjeta:hover {
+    transform: translateY(-5px);
+    border-color: #A78BFA;
+}
+
+/* Botón de imagen */
+
+.galeria-imagen-boton {
+    width: 100%;
+    height: 280px;
+    padding: 0;
+    border: none;
+    display: block;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: #171329;
+}
+
+.galeria-imagen-boton img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.galeria-tarjeta:hover .galeria-imagen-boton img {
+    transform: scale(1.05);
+}
+
+/* Información de las fotografías */
+
+.galeria-info {
+    padding: 17px;
+}
+
+.galeria-info h3 {
+    color: #E9D5FF;
+    font-size: 15px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.galeria-categoria {
+    display: inline-block;
+    padding: 6px 10px;
+    background-color: #382552;
+    color: #D8B4FE;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+/* Mensaje cuando no hay fotografías */
+
+#galeria-vacia {
+    padding: 35px;
+    text-align: center;
+    color: #C4B5D8;
+    background: #19142A;
+    border: 1px dashed #594078;
+    border-radius: 14px;
+}
+
+/* Cierre de la galería */
+
+.galeria-cierre {
+    margin-top: 45px;
+    padding: 35px 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #211936, #35204F);
+    border: 1px solid #493366;
+    border-radius: 18px;
+}
+
+.galeria-cierre h2 {
+    color: #D8B4FE;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.galeria-cierre p {
+    color: #C4B5D8;
+    line-height: 1.7;
+}
+
+/* =========================================
+   MODAL DE LA GALERÍA
+========================================= */
+
+.galeria-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: rgba(8, 5, 16, 0.92);
+}
+
+.galeria-modal.activo {
+    display: flex;
+}
+
+.galeria-modal-contenido {
+    position: relative;
+    max-width: 950px;
+    width: 100%;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#modal-imagen {
+    display: block;
+    max-width: 100%;
+    max-height: 75vh;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+}
+
+#modal-descripcion {
+    color: #E9D5FF;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#modal-cerrar {
+    position: absolute;
+    top: -18px;
+    right: -18px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #8062A8;
+    border-radius: 50%;
+    background: #382552;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#modal-cerrar:hover {
+    background: #7045A5;
+    transform: scale(1.08);
+}
+
+/* =========================================
+   RESPONSIVE - TABLETAS Y CELULARES
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .featured-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .galeria-portada {
+        padding: 32px;
+    }
+
+    .galeria-portada-decoracion {
+        min-width: 130px;
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    .detail-card {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-image-container {
+        max-width: 300px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .detail-list {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline {
+        padding-left: 30px;
+    }
+
+    .timeline::before {
+        left: 12px;
+    }
+
+    .timeline-item,
+    .timeline-item:nth-child(even) {
+        width: 100%;
+        margin-left: 0;
+        padding: 0 0 30px 20px;
+    }
+
+    .timeline-marker,
+    .timeline-item:nth-child(even) .timeline-marker {
+        left: -35px;
+        right: auto;
+        top: 20px;
+    }
+
+    .timeline-card {
+        padding: 20px;
+    }
+
+    .galeria-portada {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .galeria-portada-decoracion {
+        display: none;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .main-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .content {
+        padding: 22px;
+    }
+
+    .search-container input {
+        width: 100%;
+    }
+
+    .galeria-portada {
+        padding: 25px;
+    }
+
+    .galeria-portada h3 {
+        font-size: 25px;
+    }
+
+    .galeria-portada-datos {
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+    }
+
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .detail-card,
+    .detail-section {
+        padding: 20px;
+    }
+
+    .detail-data-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-information h1 {
+        font-size: 29px;
+    }
+
+    .detail-track {
+        grid-template-columns: 25px minmax(0, 1fr);
+    }
+
+    .track-duration {
+        grid-column: 2;
+    }
+
+    .ficha-tematica,
+    .ficha-etapa {
+        padding: 18px;
+    }
+
+    .galeria-portada {
+        padding: 22px;
+    }
+
+    .galeria-portada-datos {
+        gap: 18px;
+    }
+
+    .galeria-dato strong {
+        font-size: 21px;
+    }
+
+    .galeria-seccion {
+        padding: 18px;
+    }
+
+    .galeria-grid-seccion {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .galeria-imagen-boton {
+        height: 200px;
+    }
+
+    .galeria-info {
+        padding: 12px;
+    }
+
+    .galeria-info h3 {
+        font-size: 13px;
+    }
+
+    .galeria-encabezado h2 {
+        font-size: 21px;
+    }
+
+    .galeria-cierre {
+        padding: 25px 18px;
+    }
+
+    #modal-cerrar {
+        top: -15px;
+        right: -8px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .galeria-grid-seccion {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-imagen-boton {
+        height: 250px;
+    }
+
+}
+
+/* ========================================
+   DISTRIBUCIÓN GENERAL DE LA GALERÍA
+======================================== */
+
+.galeria-pagina {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Encabezado */
+
+.galeria-pagina .topbar {
+    width: 100%;
+    order: 1;
+}
+
+/* Ficha de bienvenida */
+
+.galeria-pagina .galeria-portada {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    order: 2;
+    margin: 25px 0;
+}
+
+/* Colección de fotografías */
+
+.galeria-pagina .galeria-contenedor {
+    display: block;
+    width: 100%;
+    order: 3;
+}
+
+/* Mensaje final */
+
+.galeria-pagina .galeria-cierre {
+    width: 100%;
+    order: 4;
+    margin-top: 30px;
+}
+
+/* Evitar que los elementos se desborden */
+
+.galeria-pagina > * {
+    min-width: 0;
+}
+
+/* ========================================
+   CURIOSIDADES - BANGTANVERSE
+======================================== */
+
+.curiosidades-portada {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #211832, #39264f, #50336a);
+    border: 1px solid rgba(205, 170, 255, 0.15);
+}
+
+.curiosidades-portada-texto {
+    flex: 1;
+}
+
+.curiosidades-etiqueta {
+    display: inline-block;
+    color: #c9a6f5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.curiosidades-portada h2 {
+    color: #ffffff;
+    font-size: 29px;
+    margin-bottom: 14px;
+}
+
+.curiosidades-portada p {
+    color: #d5c9e2;
+    line-height: 1.8;
+    max-width: 700px;
+}
+
+.curiosidades-portada-decoracion {
+    min-width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(220, 190, 255, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #e4c9ff;
+}
+
+.curiosidades-portada-decoracion span {
+    font-size: 22px;
+}
+
+.curiosidades-portada-decoracion strong {
+    font-size: 65px;
+    line-height: 1.1;
+}
+
+.curiosidades-portada-decoracion p {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.curiosidades-introduccion {
+    margin: 35px 0 25px;
+}
+
+.curiosidades-introduccion h2 {
+    color: var(--text-primary, #ffffff);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.curiosidades-introduccion p {
+    color: var(--text-secondary, #b9b2c7);
+    line-height: 1.7;
+    max-width: 750px;
+}
+
+.curiosidades-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.curiosidad-card {
+    position: relative;
+    padding: 25px;
+    border-radius: 17px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(205, 170, 255, 0.14);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.curiosidad-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(200, 160, 255, 0.55);
+}
+
+.curiosidad-numero {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    color: rgba(205, 170, 255, 0.35);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.curiosidad-icono {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: rgba(171, 123, 224, 0.15);
+    color: #d8b5ff;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.curiosidad-categoria {
+    display: block;
+    color: #c39be9;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.curiosidad-card h3 {
+    color: #f5efff;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.curiosidad-card p {
+    color: #bdb5ca;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.curiosidades-cierre {
+    margin-top: 35px;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    background: linear-gradient(120deg, #302040, #49305e);
+    border: 1px solid rgba(205, 170, 255, 0.15);
+}
+
+.curiosidades-cierre > span {
+    color: #d7b5ff;
+    font-size: 25px;
+}
+
+.curiosidades-cierre h2 {
+    color: #ffffff;
+    margin: 12px 0;
+}
+
+.curiosidades-cierre p {
+    color: #d0c3df;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .curiosidades-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .curiosidades-portada {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .curiosidades-portada-decoracion {
+        align-self: center;
+    }
+
+    .curiosidades-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ========================================
+   BOTONES DE CURIOSIDADES
+======================================== */
+
+.curiosidad-boton {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 20px;
+    padding: 10px 16px;
+    border: 1px solid rgba(205, 170, 255, 0.3);
+    border-radius: 9px;
+    background: rgba(171, 123, 224, 0.13);
+    color: #d9baff;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.curiosidad-boton:hover {
+    background: #76509a;
+    color: #ffffff;
+    border-color: #b98ce8;
+}
+
+.curiosidad-boton span {
+    font-size: 17px;
+}
+
+/* ========================================
+   VENTANA EMERGENTE
+======================================== */
+
+.curiosidad-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(9, 6, 17, 0.82);
+    backdrop-filter: blur(7px);
+}
+
+.curiosidad-modal.activo {
+    display: flex;
+}
+
+.curiosidad-modal-contenido {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 38px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #241a32, #39264d);
+    border: 1px solid rgba(205, 170, 255, 0.3);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    animation: curiosidadAparecer 0.25s ease;
+}
+
+@keyframes curiosidadAparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.curiosidad-modal-cerrar {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.curiosidad-modal-cerrar:hover {
+    background: #76509a;
+}
+
+.curiosidad-modal-contenido h2 {
+    color: #ffffff;
+    font-size: 25px;
+    line-height: 1.4;
+    margin: 10px 0 18px;
+}
+
+.curiosidad-modal-linea {
+    width: 65px;
+    height: 3px;
+    border-radius: 5px;
+    background: #bd91eb;
+    margin-bottom: 22px;
+}
+
+.curiosidad-modal-contenido > p {
+    color: #d3c8df;
+    font-size: 14px;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.curiosidad-modal-pie {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(205, 170, 255, 0.15);
+}
+
+.curiosidad-modal-pie span {
+    color: #d9baff;
+    font-size: 22px;
+}
+
+.curiosidad-modal-pie p {
+    color: #a99bb9;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+}
+
+@media (max-width: 600px) {
+    .curiosidad-modal-contenido {
+        padding: 30px 22px;
+    }
+
+    .curiosidad-modal-contenido h2 {
+        font-size: 21px;
+    }
+}
+
+
+/* ========================================
+   ACERCA DE - BANGTANVERSE
+======================================== */
+
+.acerca-portada {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 38px;
+    margin-bottom: 35px;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #211832, #39264f, #50336a);
+    border: 1px solid rgba(205, 170, 255, 0.15);
+}
+
+.acerca-portada-texto {
+    flex: 1;
+}
+
+.acerca-etiqueta {
+    display: inline-block;
+    color: #c9a6f5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.acerca-portada h2 {
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 17px;
+}
+
+.acerca-portada-texto p {
+    color: #d5c9e2;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+    max-width: 750px;
+}
+
+.acerca-portada-decoracion {
+    min-width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(220, 190, 255, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #e4c9ff;
+}
+
+.acerca-portada-decoracion span {
+    font-size: 22px;
+}
+
+.acerca-portada-decoracion strong {
+    font-size: 43px;
+    letter-spacing: 3px;
+}
+
+.acerca-portada-decoracion p {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.acerca-seccion {
+    margin: 40px 0;
+}
+
+.acerca-titulo {
+    margin-bottom: 23px;
+}
+
+.acerca-titulo h2 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.acerca-titulo p {
+    color: #bdb5ca;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* PROPÓSITO */
+
+.acerca-proposito {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 28px;
+    border-radius: 17px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(205, 170, 255, 0.14);
+}
+
+.acerca-proposito-icono {
+    min-width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: rgba(171, 123, 224, 0.15);
+    color: #d8b5ff;
+    font-size: 28px;
+}
+
+.acerca-proposito h3 {
+    color: #f5efff;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.acerca-proposito p {
+    color: #bdb5ca;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* OBJETIVOS */
+
+.acerca-objetivos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.acerca-objetivo-card {
+    padding: 25px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(205, 170, 255, 0.14);
+    transition: transform 0.25s ease;
+}
+
+.acerca-objetivo-card:hover {
+    transform: translateY(-4px);
+}
+
+.acerca-objetivo-card > span {
+    color: #c39be9;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.acerca-objetivo-card h3 {
+    color: #f5efff;
+    font-size: 16px;
+    margin: 15px 0 10px;
+}
+
+.acerca-objetivo-card p {
+    color: #bdb5ca;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* SECCIONES DEL SITIO */
+
+.acerca-secciones-lista {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.acerca-seccion-item {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 17px;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(205, 170, 255, 0.12);
+}
+
+.acerca-seccion-item > span {
+    min-width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgba(171, 123, 224, 0.15);
+    color: #d8b5ff;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.acerca-seccion-item h3 {
+    color: #f5efff;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.acerca-seccion-item p {
+    color: #aaa1b8;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* TECNOLOGÍAS */
+
+.acerca-tecnologias-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.acerca-tecnologia-card {
+    padding: 24px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(205, 170, 255, 0.14);
+}
+
+.acerca-tecnologia-card strong {
+    color: #d8b5ff;
+    font-size: 18px;
+}
+
+.acerca-tecnologia-card p {
+    color: #bdb5ca;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+/* CRÉDITOS */
+
+.acerca-creditos {
+    padding: 38px;
+    margin-top: 45px;
+    border-radius: 20px;
+    text-align: center;
+    background: linear-gradient(120deg, #302040, #49305e);
+    border: 1px solid rgba(205, 170, 255, 0.15);
+}
+
+.acerca-creditos-icono {
+    display: block;
+    color: #d7b5ff;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.acerca-creditos h2 {
+    color: #ffffff;
+    font-size: 25px;
+    margin: 10px 0 17px;
+}
+
+.acerca-creditos > p {
+    max-width: 700px;
+    margin: 0 auto 12px;
+    color: #d0c3df;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.acerca-creditos-final {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.acerca-creditos-final strong {
+    color: #e1c5ff;
+    font-size: 24px;
+}
+
+.acerca-creditos-final span {
+    color: #bca1d7;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* PIE DE PÁGINA */
+
+.acerca-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 25px 5px;
+    margin-top: 20px;
+    border-top: 1px solid rgba(205, 170, 255, 0.12);
+}
+
+.acerca-footer p {
+    color: #bdb5ca;
+    font-size: 11px;
+}
+
+.acerca-footer span {
+    color: #9888aa;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .acerca-tecnologias-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .acerca-portada {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .acerca-portada-decoracion {
+        align-self: center;
+    }
+
+    .acerca-secciones-lista {
+        grid-template-columns: 1fr;
+    }
+
+    .acerca-objetivos-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .acerca-tecnologias-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .acerca-proposito {
+        flex-direction: column;
+    }
+
+    .acerca-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+/* ==========================================
+   BANGTANVERSE - BUSCADOR GENERAL
+========================================== */
+
+.search-container {
+    position: relative;
+}
+
+.search-results {
+    width: min(850px, 92%);
+    margin: 20px auto;
+    padding: 22px;
+    background: #171329;
+    border: 1px solid #514477;
+    border-radius: 14px;
+    color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.search-results[hidden] {
+    display: none;
+}
+
+.search-results-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.search-results-header h2 {
+    margin: 0;
+    color: #d9c8ff;
+    font-size: 20px;
+}
+
+.search-results-header button {
+    padding: 8px 14px;
+    border: 1px solid #8065bd;
+    border-radius: 8px;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.search-results-header button:hover {
+    background: #514477;
+}
+
+.search-count {
+    color: #c5b6e9;
+    margin-bottom: 15px;
+}
+
+.search-result-card {
+    display: block;
+    padding: 16px;
+    margin-bottom: 12px;
+    background: #211b38;
+    border: 1px solid #40345e;
+    border-radius: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.search-result-card:hover {
+    background: #30244d;
+    border-color: #a78bfa;
+    transform: translateY(-2px);
+}
+
+.search-result-card h3 {
+    margin: 0 0 8px;
+    color: #cbb5ff;
+    font-size: 17px;
+}
+
+.search-result-card p {
+    margin: 0 0 10px;
+    color: #d4cfe0;
+    line-height: 1.6;
+}
+
+.search-result-card span {
+    color: #b69aff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.search-empty {
+    padding: 20px;
+    text-align: center;
+    color: #d4cfe0;
+}
+
+@media (max-width: 600px) {
+    .search-results {
+        padding: 15px;
+    }
+
+    .search-results-header h2 {
+        font-size: 17px;
+    }
+}
+
+/* ==========================================
+   DETALLE INDIVIDUAL DE GALERÍA
+========================================== */
+
+.galeria-detalle-container {
+    width: min(1250px, 94%);
+    margin: 35px auto;
+}
+
+.galeria-detalle-card {
+    grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.8fr);
+    align-items: center;
+    gap: 35px;
+    padding: 35px;
+}
+
+.galeria-detalle-imagen-contenedor {
+    width: 100%;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.galeria-detalle-imagen {
+    display: block;
+    width: 100%;
+    height: 650px;
+    max-height: none;
+    object-fit: cover;
+    object-position: center;
+}
+
+.galeria-detalle-card .detail-information h2 {
+    margin: 18px 0;
+}
+
+.galeria-detalle-nota {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 18px;
+    border-radius: 14px;
+    background: rgba(139, 92, 246, 0.12);
+    border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.galeria-detalle-nota span {
+    color: #C4A7FF;
+    font-size: 22px;
+}
+
+.galeria-detalle-nota p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* TARJETAS DE LA GALERÍA */
+
+.galeria-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.galeria-card:hover {
+    text-decoration: none;
+}
+
+/* ADAPTACIÓN A PANTALLAS PEQUEÑAS */
+
+@media (max-width: 900px) {
+
+    .galeria-detalle-card {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-detalle-imagen-contenedor {
+        min-height: 350px;
+    }
+
+    .galeria-detalle-imagen {
+        height: 420px;
+        max-height: none;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .galeria-detalle-card {
+        padding: 18px;
+    }
+
+    .galeria-detalle-imagen-contenedor {
+        min-height: 250px;
+    }
+
+    .galeria-detalle-imagen {
+        height: 300px;
+    }
+
+}
+
+/* ==========================================
+   BANGTANVERSE - GALERÍA MULTIMEDIA
+========================================== */
+
+/* Contenedor de todas las secciones */
+.galeria-pagina #galeria-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    width: 100%;
+}
+
+/* Secciones independientes */
+.galeria-pagina .galeria-seccion {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+    margin: 0;
+    background: linear-gradient(145deg, #211936, #19142A);
+    border: 1px solid #493366;
+    border-radius: 18px;
+}
+
+/* Encabezados */
+.galeria-pagina .galeria-seccion-encabezado {
+    margin-bottom: 25px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #493366;
+}
+
+.galeria-pagina .galeria-seccion-encabezado h2 {
+    color: #D8B4FE;
+    margin-bottom: 9px;
+}
+
+.galeria-pagina .galeria-seccion-encabezado p {
+    color: #C4B5D8;
+    line-height: 1.6;
+}
+
+/* Cuadrícula de fotografías */
+.galeria-pagina .galeria-grid-seccion {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    align-items: stretch;
+}
+
+/* Tarjeta individual */
+.galeria-pagina .galeria-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    background: #171329;
+    border: 1px solid #493366;
+    border-radius: 16px;
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.3s ease, border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.galeria-pagina .galeria-card:hover {
+    transform: translateY(-5px);
+    border-color: #A78BFA;
+    box-shadow: 0 8px 22px rgba(139, 92, 246, 0.20);
+}
+
+/* Fotografía dentro de su tarjeta */
+.galeria-pagina .galeria-card img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    min-height: 260px;
+    max-height: 260px;
+    object-fit: cover;
+    object-position: center;
+    background: #100D1D;
+    transform: none;
+}
+
+/* Información de cada fotografía */
+.galeria-pagina .galeria-card-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 115px;
+    padding: 17px;
+    gap: 9px;
+    background: #171329;
+}
+
+.galeria-pagina .galeria-card-info h3 {
+    color: #E9D5FF;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.galeria-pagina .galeria-card-info p {
+    color: #C4B5D8;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Tabletas */
+@media (max-width: 1100px) {
+    .galeria-pagina .galeria-grid-seccion {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Celulares */
+@media (max-width: 650px) {
+    .galeria-pagina .galeria-seccion {
+        padding: 16px;
+    }
+
+    .galeria-pagina .galeria-grid-seccion {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================
+   CORRECCIÓN ARIRANG COMEBACK LIVE
+========================================== */
+
+.galeria-card {
+    position: relative;
+}
+
+.galeria-card img {
+    width: 100%;
+    height: 260px;
+    min-height: 260px;
+    max-height: 260px;
+    object-fit: cover;
+    display: block;
+    transform: none;
+}
+
+.galeria-card-info {
+    position: relative;
+    z-index: 1;
+    background: #171329;
+    min-height: 115px;
+}
+
+/* ==========================================
+   AJUSTE RESPONSIVE DE LA GALERÍA
+========================================== */
+
+@media (max-width: 800px) {
+
+    .galeria-pagina .galeria-portada {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+/* ==========================================
+   AJUSTE RESPONSIVE FINAL DE LA GALERÍA
+========================================== */
+
+@media (max-width: 800px) {
+
+    .galeria-pagina .galeria-portada {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}

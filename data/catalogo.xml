@@ -1,0 +1,2622 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+
+<catalogo>
+
+    <!-- ================================= -->
+    <!-- LOS SIETE INTEGRANTES DE BTS      -->
+    <!-- ================================= -->
+
+<registro id="1">
+    <tipo>Integrante</tipo>
+    <nombre>RM</nombre>
+    <anio>2013</anio>
+    <descripcion>Líder de BTS, rapero, compositor y productor musical. Anteriormente utilizó el nombre artístico Rap Monster.</descripcion>
+
+    <datosIntegrante>
+        <nombreReal>Kim Namjoon</nombreReal>
+        <fechaNacimiento>12 de septiembre de 1994</fechaNacimiento>
+        <lugarNacimiento>Sangdo-dong, distrito de Dongjak, Seúl, Corea del Sur. Creció en Ilsan, Goyang.</lugarNacimiento>
+        <nacionalidad>Surcoreana</nacionalidad>
+        <ocupacion>Rapero, compositor, productor musical y líder de BTS.</ocupacion>
+
+        <biografia>
+            Kim Namjoon, conocido artísticamente como RM, es un rapero, compositor y productor musical surcoreano. Es el líder de BTS y uno de los principales responsables de la identidad musical del grupo.
+
+            Antes de debutar con BTS, participó en la escena underground del hip-hop coreano utilizando nombres como Runch Randa. En 2013 debutó como integrante de BTS bajo el nombre Rap Monster, que posteriormente simplificó a RM.
+
+            Además de su trabajo grupal, ha desarrollado una carrera individual caracterizada por la exploración de diferentes estilos musicales, la escritura personal y la colaboración con artistas de distintas partes del mundo.
+        </biografia>
+
+        <discografiaSolista>
+            <lanzamiento>
+                <nombreLanzamiento>RM</nombreLanzamiento>
+                <anioLanzamiento>2015</anioLanzamiento>
+                <tipoLanzamiento>Mixtape</tipoLanzamiento>
+                <descripcionLanzamiento>Primer mixtape individual de RM, publicado el 20 de marzo de 2015. Contiene 11 canciones y presenta su identidad musical dentro del hip-hop.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>mono.</nombreLanzamiento>
+                <anioLanzamiento>2018</anioLanzamiento>
+                <tipoLanzamiento>Mixtape</tipoLanzamiento>
+                <descripcionLanzamiento>Segundo mixtape individual de RM, publicado el 23 de octubre de 2018. Está compuesto por siete canciones y explora sonidos introspectivos y atmosféricos.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Indigo</nombreLanzamiento>
+                <anioLanzamiento>2022</anioLanzamiento>
+                <tipoLanzamiento>Álbum de estudio</tipoLanzamiento>
+                <descripcionLanzamiento>Primer álbum de estudio individual de RM, publicado el 2 de diciembre de 2022. Incluye colaboraciones con artistas como Erykah Badu, Anderson .Paak y Tablo.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Right Place, Wrong Person</nombreLanzamiento>
+                <anioLanzamiento>2024</anioLanzamiento>
+                <tipoLanzamiento>Segundo álbum de estudio</tipoLanzamiento>
+                <descripcionLanzamiento>Segundo álbum de estudio individual de RM, publicado el 24 de mayo de 2024. Contiene 11 canciones y explora diferentes emociones y estilos musicales.</descripcionLanzamiento>
+            </lanzamiento>
+        </discografiaSolista>
+
+        <colaboraciones>
+            <colaboracion>
+                <cancion>P.D.D.</cancion>
+                <artista>Warren G</artista>
+                <anioColaboracion>2015</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Change</cancion>
+                <artista>Wale</artista>
+                <anioColaboracion>2017</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Crying Over You</cancion>
+                <artista>HONNE</artista>
+                <anioColaboracion>2019</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Winter Flower</cancion>
+                <artista>Younha</artista>
+                <anioColaboracion>2020</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Smoke Sprite</cancion>
+                <artista>So!YoON!</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Neva Play</cancion>
+                <artista>Megan Thee Stallion</artista>
+                <anioColaboracion>2024</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Stop The Rain</cancion>
+                <artista>Tablo</artista>
+                <anioColaboracion>2025</anioColaboracion>
+            </colaboracion>
+        </colaboraciones>
+    </datosIntegrante>
+</registro>
+
+<registro id="2">
+
+    <tipo>Integrante</tipo>
+    <nombre>Jin</nombre>
+    <anio>1992</anio>
+    <descripcion>Vocalista de BTS. Es reconocido por su voz, su sentido del humor y su trayectoria musical como solista.</descripcion>
+
+    <datosIntegrante>
+
+        <nombreReal>Kim Seok-jin (김석진)</nombreReal>
+
+        <fechaNacimiento>4 de diciembre de 1992</fechaNacimiento>
+
+        <lugarNacimiento>Anyang, Gyeonggi-do, Corea del Sur</lugarNacimiento>
+
+        <nacionalidad>Surcoreana</nacionalidad>
+
+        <ocupacion>Cantante, compositor y miembro de BTS</ocupacion>
+
+        <biografia>
+            Jin, cuyo nombre real es Kim Seok-jin, es un cantante surcoreano y uno de los siete integrantes de BTS. Se incorporó al grupo como vocalista y debutó oficialmente el 13 de junio de 2013.
+
+            A lo largo de su trayectoria ha destacado por su interpretación vocal y por canciones en las que transmite emociones relacionadas con el amor, la nostalgia y la esperanza.
+
+            También ha desarrollado una carrera como solista, publicando canciones individuales, participando en bandas sonoras y lanzando sus propios álbumes. Entre sus trabajos más conocidos se encuentran The Astronaut, Happy y Echo.
+        </biografia>
+
+        <discografiaSolista>
+
+            <lanzamiento>
+                <nombreLanzamiento>Tonight</nombreLanzamiento>
+                <anioLanzamiento>2019</anioLanzamiento>
+                <tipoLanzamiento>Canción individual</tipoLanzamiento>
+                <descripcionLanzamiento>Una canción personal dedicada al cariño y los recuerdos relacionados con sus mascotas.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Abyss</nombreLanzamiento>
+                <anioLanzamiento>2020</anioLanzamiento>
+                <tipoLanzamiento>Canción digital</tipoLanzamiento>
+                <descripcionLanzamiento>Una composición introspectiva en la que Jin expresa sentimientos personales.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Yours</nombreLanzamiento>
+                <anioLanzamiento>2021</anioLanzamiento>
+                <tipoLanzamiento>Banda sonora (OST)</tipoLanzamiento>
+                <descripcionLanzamiento>Canción interpretada para la banda sonora del drama surcoreano Jirisan.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Super Tuna</nombreLanzamiento>
+                <anioLanzamiento>2021</anioLanzamiento>
+                <tipoLanzamiento>Canción digital</tipoLanzamiento>
+                <descripcionLanzamiento>Una canción divertida inspirada en la pesca, que se popularizó por su ritmo y coreografía.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>The Astronaut</nombreLanzamiento>
+                <anioLanzamiento>2022</anioLanzamiento>
+                <tipoLanzamiento>Single solista</tipoLanzamiento>
+                <descripcionLanzamiento>Su primer lanzamiento solista oficial, realizado en colaboración musical con Coldplay.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Happy</nombreLanzamiento>
+                <anioLanzamiento>2024</anioLanzamiento>
+                <tipoLanzamiento>EP</tipoLanzamiento>
+                <descripcionLanzamiento>Su primer EP solista, con canciones que exploran la felicidad, el amor y las emociones personales.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Echo</nombreLanzamiento>
+                <anioLanzamiento>2025</anioLanzamiento>
+                <tipoLanzamiento>Segundo EP solista</tipoLanzamiento>
+                <descripcionLanzamiento>Su segundo EP solista, que incluye canciones como Don't Say You Love Me, Nothing Without Your Love y Loser.</descripcionLanzamiento>
+            </lanzamiento>
+
+        </discografiaSolista>
+
+        <colaboraciones>
+
+            <colaboracion>
+                <cancion>The Astronaut</cancion>
+                <artista>Coldplay</artista>
+                <anioColaboracion>2022</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Heart on the Window</cancion>
+                <artista>Wendy</artista>
+                <anioColaboracion>2024</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Loser</cancion>
+                <artista>YENA</artista>
+                <anioColaboracion>2025</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Falling</cancion>
+                <artista>Taka</artista>
+                <anioColaboracion>2024</anioColaboracion>
+            </colaboracion>
+
+        </colaboraciones>
+
+    </datosIntegrante>
+
+</registro>
+
+<registro id="3">
+
+    <tipo>Integrante</tipo>
+    <nombre>SUGA</nombre>
+    <anio>1993</anio>
+    <descripcion>Rapero, compositor y productor musical de BTS. También desarrolla su carrera solista bajo el nombre artístico Agust D.</descripcion>
+
+    <datosIntegrante>
+
+        <nombreReal>Min Yoon-gi (민윤기)</nombreReal>
+
+        <fechaNacimiento>9 de marzo de 1993</fechaNacimiento>
+
+        <lugarNacimiento>Daegu, Corea del Sur</lugarNacimiento>
+
+        <nacionalidad>Surcoreana</nacionalidad>
+
+        <ocupacion>Rapero, compositor y productor musical</ocupacion>
+
+        <biografia>
+            SUGA, cuyo nombre real es Min Yoon-gi, es un rapero, compositor y productor musical surcoreano. Forma parte de BTS desde su debut en 2013 y es reconocido por su estilo de rap, sus habilidades de producción y su participación en la composición de numerosas canciones del grupo.
+
+            Paralelamente a BTS, desarrolló una carrera solista bajo el nombre artístico Agust D. En sus proyectos individuales explora experiencias personales, emociones, crecimiento, identidad y diferentes aspectos de su trayectoria artística.
+
+            Su trabajo como solista incluye los mixtapes Agust D y D-2, así como el álbum D-DAY, con el que consolidó su identidad musical individual.
+        </biografia>
+
+        <discografiaSolista>
+
+            <lanzamiento>
+                <nombreLanzamiento>Agust D</nombreLanzamiento>
+                <anioLanzamiento>2016</anioLanzamiento>
+                <tipoLanzamiento>Mixtape</tipoLanzamiento>
+                <descripcionLanzamiento>Primer mixtape publicado bajo su nombre artístico Agust D. Presenta una propuesta de hip-hop con letras personales.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>D-2</nombreLanzamiento>
+                <anioLanzamiento>2020</anioLanzamiento>
+                <tipoLanzamiento>Mixtape</tipoLanzamiento>
+                <descripcionLanzamiento>Segundo mixtape de Agust D, que incluye canciones como Daechwita, People y Strange.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>D-DAY</nombreLanzamiento>
+                <anioLanzamiento>2023</anioLanzamiento>
+                <tipoLanzamiento>Álbum de estudio</tipoLanzamiento>
+                <descripcionLanzamiento>Primer álbum de estudio de Agust D. Incluye canciones como Haegeum, Amygdala y Snooze.</descripcionLanzamiento>
+            </lanzamiento>
+
+        </discografiaSolista>
+
+        <colaboraciones>
+
+            <colaboracion>
+                <cancion>Song Request</cancion>
+                <artista>Lee Sora</artista>
+                <anioColaboracion>2019</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Eight</cancion>
+                <artista>IU</artista>
+                <anioColaboracion>2020</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>That That</cancion>
+                <artista>PSY</artista>
+                <anioColaboracion>2022</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>People Pt.2</cancion>
+                <artista>IU</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Snooze</cancion>
+                <artista>Ryuichi Sakamoto y Woosung</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Haegeum</cancion>
+                <artista>Agust D</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+        </colaboraciones>
+
+    </datosIntegrante>
+
+</registro>
+
+<registro id="4">
+
+    <tipo>Integrante</tipo>
+    <nombre>j-hope</nombre>
+    <anio>1994</anio>
+    <descripcion>Rapero, bailarín, compositor y productor de BTS. Es reconocido por su energía, creatividad y estilo musical.</descripcion>
+
+    <datosIntegrante>
+
+        <nombreReal>Jung Ho-seok (정호석)</nombreReal>
+
+        <fechaNacimiento>18 de febrero de 1994</fechaNacimiento>
+
+        <lugarNacimiento>Gwangju, Corea del Sur</lugarNacimiento>
+
+        <nacionalidad>Surcoreana</nacionalidad>
+
+        <ocupacion>Rapero, bailarín, compositor y productor musical</ocupacion>
+
+        <biografia>
+            j-hope, cuyo nombre real es Jung Ho-seok, es un artista surcoreano y uno de los siete integrantes de BTS. Antes de debutar con el grupo, desarrolló habilidades como bailarín y formó parte de una comunidad de baile en su ciudad natal.
+
+            Desde el debut de BTS en 2013, ha destacado por su capacidad para el rap, el baile y la interpretación escénica. También participa en la composición y producción musical.
+
+            En su carrera solista ha explorado diferentes estilos, combinando hip-hop, pop, funk y otros sonidos. Sus proyectos Hope World, Jack In The Box y HOPE ON THE STREET VOL.1 muestran distintas facetas de su identidad artística.
+        </biografia>
+
+        <discografiaSolista>
+
+            <lanzamiento>
+                <nombreLanzamiento>Hope World</nombreLanzamiento>
+                <anioLanzamiento>2018</anioLanzamiento>
+                <tipoLanzamiento>Mixtape</tipoLanzamiento>
+                <descripcionLanzamiento>Primer mixtape de j-hope. Incluye canciones como Daydream, Airplane y Hope World.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Chicken Noodle Soup</nombreLanzamiento>
+                <anioLanzamiento>2019</anioLanzamiento>
+                <tipoLanzamiento>Single</tipoLanzamiento>
+                <descripcionLanzamiento>Colaboración con Becky G que incorpora elementos de hip-hop y referencias a una canción popular de la cultura musical estadounidense.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Jack In The Box</nombreLanzamiento>
+                <anioLanzamiento>2022</anioLanzamiento>
+                <tipoLanzamiento>Álbum de estudio</tipoLanzamiento>
+                <descripcionLanzamiento>Primer álbum de estudio de j-hope. Presenta una propuesta musical más experimental y personal.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>On The Street</nombreLanzamiento>
+                <anioLanzamiento>2023</anioLanzamiento>
+                <tipoLanzamiento>Single</tipoLanzamiento>
+                <descripcionLanzamiento>Canción en colaboración con J. Cole que refleja su conexión con el baile, la música y sus seguidores.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>HOPE ON THE STREET VOL.1</nombreLanzamiento>
+                <anioLanzamiento>2024</anioLanzamiento>
+                <tipoLanzamiento>EP</tipoLanzamiento>
+                <descripcionLanzamiento>Proyecto musical inspirado en sus raíces como bailarín. Incluye colaboraciones con artistas como Jung Kook, Benny Blanco, Nile Rodgers y Huh Yunjin.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Sweet Dreams</nombreLanzamiento>
+                <anioLanzamiento>2025</anioLanzamiento>
+                <tipoLanzamiento>Single</tipoLanzamiento>
+                <descripcionLanzamiento>Canción en colaboración con Miguel que explora sonidos pop y R&amp;B.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>MONA LISA</nombreLanzamiento>
+                <anioLanzamiento>2025</anioLanzamiento>
+                <tipoLanzamiento>Single</tipoLanzamiento>
+                <descripcionLanzamiento>Lanzamiento solista que combina ritmos contemporáneos y una propuesta musical dinámica.</descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Killin' It Girl</nombreLanzamiento>
+                <anioLanzamiento>2025</anioLanzamiento>
+                <tipoLanzamiento>Single</tipoLanzamiento>
+                <descripcionLanzamiento>Canción en colaboración con GloRilla, con influencias de hip-hop y sonidos urbanos.</descripcionLanzamiento>
+            </lanzamiento>
+
+        </discografiaSolista>
+
+        <colaboraciones>
+
+            <colaboracion>
+                <cancion>Chicken Noodle Soup</cancion>
+                <artista>Becky G</artista>
+                <anioColaboracion>2019</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Airplane</cancion>
+                <artista>J. Cole</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>On The Street</cancion>
+                <artista>J. Cole</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Neuron</cancion>
+                <artista>Gaeko y Yoon Mirae</artista>
+                <anioColaboracion>2024</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Sweet Dreams</cancion>
+                <artista>Miguel</artista>
+                <anioColaboracion>2025</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Killin' It Girl</cancion>
+                <artista>GloRilla</artista>
+                <anioColaboracion>2025</anioColaboracion>
+            </colaboracion>
+
+        </colaboraciones>
+
+    </datosIntegrante>
+
+</registro>
+
+    
+<registro id="5">
+    <tipo>Integrante</tipo>
+    <nombre>Jimin</nombre>
+    <anio>2013</anio>
+
+    <descripcion>
+        Vocalista y bailarín de BTS. Su nombre real es Park Jimin. Es reconocido por su expresividad artística, su técnica de baile y su distintivo tono vocal.
+    </descripcion>
+
+    <datosIntegrante>
+
+        <nombreReal>Park Jimin</nombreReal>
+
+        <fechaNacimiento>13 de octubre de 1995</fechaNacimiento>
+
+        <lugarNacimiento>Busan, Corea del Sur.</lugarNacimiento>
+
+        <nacionalidad>Surcoreana</nacionalidad>
+
+        <ocupacion>Cantante, bailarín y compositor de BTS.</ocupacion>
+
+        <biografia>
+            Park Jimin, conocido artísticamente como Jimin, es un cantante, bailarín y compositor surcoreano. Nació el 13 de octubre de 1995 en Busan, Corea del Sur.
+
+            Antes de debutar, estudió danza contemporánea y desarrolló habilidades artísticas que posteriormente se convirtieron en una parte importante de su identidad como intérprete. Se incorporó a Big Hit Entertainment como aprendiz y debutó con BTS el 13 de junio de 2013.
+
+            Dentro del grupo ha destacado por su participación vocal, sus interpretaciones y su estilo de baile. Entre sus canciones individuales publicadas como parte de BTS se encuentran Lie, Serendipity y Filter.
+
+            En 2018 publicó Promise, una canción individual que compartió con sus seguidores. Posteriormente lanzó Christmas Love en 2020 y colaboró con Ha Sung-woon en With You, canción perteneciente a la banda sonora del drama Our Blues.
+
+            En marzo de 2023 presentó FACE, su primer miniálbum individual, con el que exploró emociones personales y diferentes estilos musicales. Ese mismo año participó en Vibe de Taeyang y en Angel Pt. 1, perteneciente a la banda sonora de Fast X.
+
+            En julio de 2024 publicó MUSE, su segundo miniálbum individual. Este lanzamiento desarrolla una temática relacionada con la búsqueda de inspiración y el amor, e incluye colaboraciones con Loco y Sofia Carson.
+
+            La trayectoria de Jimin como solista refleja su evolución artística y su interés por explorar distintas formas de expresión musical.
+        </biografia>
+
+        <discografiaSolista>
+
+            <lanzamiento>
+                <nombreLanzamiento>Promise</nombreLanzamiento>
+                <anioLanzamiento>2018</anioLanzamiento>
+                <tipoLanzamiento>Canción individual</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 30 de diciembre de 2018 a través de SoundCloud. Jimin participó en su composición y presenta un mensaje personal relacionado con el cuidado de uno mismo y las promesas personales.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Christmas Love</nombreLanzamiento>
+                <anioLanzamiento>2020</anioLanzamiento>
+                <tipoLanzamiento>Canción individual</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 24 de diciembre de 2020. Es una composición especial de Jimin que transmite alegría, nostalgia y recuerdos relacionados con la Navidad.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>With You</nombreLanzamiento>
+                <anioLanzamiento>2022</anioLanzamiento>
+                <tipoLanzamiento>Banda sonora original (OST)</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción interpretada por Jimin y Ha Sung-woon, publicada el 24 de abril de 2022 para la banda sonora del drama surcoreano Our Blues. Es una balada que expresa sentimientos de cariño y conexión.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>FACE</nombreLanzamiento>
+                <anioLanzamiento>2023</anioLanzamiento>
+                <tipoLanzamiento>Primer miniálbum individual (EP)</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Primer miniálbum individual de Jimin, publicado el 24 de marzo de 2023. Contiene seis canciones y explora experiencias personales, emociones y el proceso de encontrarse a uno mismo. Su canción principal es Like Crazy.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Closer Than This</nombreLanzamiento>
+                <anioLanzamiento>2023</anioLanzamiento>
+                <tipoLanzamiento>Sencillo digital</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 22 de diciembre de 2023 como un mensaje especial dedicado a ARMY. Expresa el vínculo entre Jimin y sus seguidores.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>MUSE</nombreLanzamiento>
+                <anioLanzamiento>2024</anioLanzamiento>
+                <tipoLanzamiento>Segundo miniálbum individual (EP)</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Segundo miniálbum individual de Jimin, publicado el 19 de julio de 2024. Contiene siete canciones y desarrolla una historia relacionada con la búsqueda de inspiración y el amor. Incluye colaboraciones con Loco y Sofia Carson.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+        </discografiaSolista>
+
+        <colaboraciones>
+
+            <colaboracion>
+                <cancion>With You</cancion>
+                <artista>Ha Sung-woon</artista>
+                <anioColaboracion>2022</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Vibe</cancion>
+                <artista>Taeyang</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Angel Pt. 1</cancion>
+                <artista>Kodak Black, NLE Choppa, JVKE y Muni Long</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Smeraldo Garden Marching Band</cancion>
+                <artista>Loco</artista>
+                <anioColaboracion>2024</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Slow Dance</cancion>
+                <artista>Sofia Carson</artista>
+                <anioColaboracion>2024</anioColaboracion>
+            </colaboracion>
+
+        </colaboraciones>
+
+    </datosIntegrante>
+</registro>
+   
+<registro id="6">
+    <tipo>Integrante</tipo>
+    <nombre>V</nombre>
+    <anio>2013</anio>
+
+    <descripcion>
+        Vocalista de BTS, compositor y actor. Su nombre real es Kim Taehyung y es reconocido por su voz profunda y su versatilidad musical.
+    </descripcion>
+
+    <datosIntegrante>
+
+        <nombreReal>Kim Taehyung</nombreReal>
+
+        <fechaNacimiento>30 de diciembre de 1995</fechaNacimiento>
+
+        <lugarNacimiento>Geochang, provincia de Gyeongsang del Sur, Corea del Sur. Creció en Daegu.</lugarNacimiento>
+
+        <nacionalidad>Surcoreana</nacionalidad>
+
+        <ocupacion>Cantante, compositor, productor musical y actor.</ocupacion>
+
+        <biografia>
+            Kim Taehyung, conocido artísticamente como V, es un cantante, compositor y actor surcoreano. Nació el 30 de diciembre de 1995 en Geochang, Corea del Sur.
+
+            Debutó como integrante de BTS el 13 de junio de 2013. Dentro del grupo forma parte de la línea vocal y es reconocido por su tono de voz grave, su interpretación expresiva y su estilo artístico.
+
+            En 2016 participó como actor en el drama histórico Hwarang: The Poet Warrior Youth, utilizando su nombre real. Para su banda sonora interpretó junto a Jin la canción It's Definitely You.
+
+            V también comenzó a desarrollar su identidad musical individual mediante canciones como Scenery, Winter Bear y Sweet Night, esta última perteneciente a la banda sonora del drama Itaewon Class.
+
+            En 2023 realizó su debut oficial como solista con Layover, su primer miniálbum. Este lanzamiento presentó una propuesta musical influenciada por el R&amp;B, el pop y los sonidos suaves, mostrando una faceta más personal de su expresión artística.
+
+            Posteriormente publicó FRI(END)S en 2024 y colaboró con artistas como UMI, Park Hyo Shin y Bing Crosby. Su trayectoria individual refleja su interés por la música, la fotografía, la actuación y diferentes formas de expresión creativa.
+        </biografia>
+
+        <discografiaSolista>
+
+            <lanzamiento>
+                <nombreLanzamiento>Scenery</nombreLanzamiento>
+                <anioLanzamiento>2019</anioLanzamiento>
+                <tipoLanzamiento>Canción individual</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 30 de enero de 2019. Fue escrita y compuesta por V y presenta una interpretación acústica e íntima que expresa recuerdos y sentimientos personales.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Winter Bear</nombreLanzamiento>
+                <anioLanzamiento>2019</anioLanzamiento>
+                <tipoLanzamiento>Canción individual</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 10 de agosto de 2019. Interpretada principalmente en inglés, destaca por sus sonidos tranquilos y una atmósfera cálida. V participó en su composición y dirección creativa.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Sweet Night</nombreLanzamiento>
+                <anioLanzamiento>2020</anioLanzamiento>
+                <tipoLanzamiento>Banda sonora original (OST)</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 13 de marzo de 2020 para la banda sonora del drama surcoreano Itaewon Class. Es una pieza de estilo indie pop interpretada en inglés y compuesta por V.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Christmas Tree</nombreLanzamiento>
+                <anioLanzamiento>2021</anioLanzamiento>
+                <tipoLanzamiento>Banda sonora original (OST)</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 24 de diciembre de 2021 para la banda sonora del drama Our Beloved Summer. Presenta una interpretación suave y emotiva, acompañada de una instrumentación delicada.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Layover</nombreLanzamiento>
+                <anioLanzamiento>2023</anioLanzamiento>
+                <tipoLanzamiento>Primer miniálbum individual (EP)</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Primer miniálbum de V, publicado el 8 de septiembre de 2023. Contiene seis pistas: Rainy Days, Blue, Love Me Again, Slow Dancing, For Us y Slow Dancing (Piano Ver.). Explora sonidos R&amp;B pop y soul.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>FRI(END)S</nombreLanzamiento>
+                <anioLanzamiento>2024</anioLanzamiento>
+                <tipoLanzamiento>Sencillo digital</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Sencillo publicado el 15 de marzo de 2024. Combina sonidos pop, soul y R&amp;B para desarrollar una historia sobre los sentimientos que pueden surgir dentro de una amistad.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>wherever u r</nombreLanzamiento>
+                <anioLanzamiento>2023</anioLanzamiento>
+                <tipoLanzamiento>Sencillo colaborativo</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 30 de diciembre de 2023 junto a la cantante estadounidense UMI. Es una colaboración de estilo R&amp;B que transmite un mensaje de cercanía y conexión a pesar de la distancia.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Winter Ahead</nombreLanzamiento>
+                <anioLanzamiento>2024</anioLanzamiento>
+                <tipoLanzamiento>Sencillo colaborativo</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 29 de noviembre de 2024 junto al cantante surcoreano Park Hyo Shin. Presenta una atmósfera de jazz pop y una temática relacionada con el amor y la compañía.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>White Christmas</nombreLanzamiento>
+                <anioLanzamiento>2024</anioLanzamiento>
+                <tipoLanzamiento>Sencillo colaborativo</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Versión especial de la canción clásica de Bing Crosby, publicada el 6 de diciembre de 2024. V participa en esta interpretación junto a la grabación original de Bing Crosby.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+        </discografiaSolista>
+
+        <colaboraciones>
+
+            <colaboracion>
+                <cancion>95 Graduation</cancion>
+                <artista>Jimin</artista>
+                <anioColaboracion>2014</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>It's Definitely You</cancion>
+                <artista>Jin</artista>
+                <anioColaboracion>2016</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>4 O'Clock</cancion>
+                <artista>RM</artista>
+                <anioColaboracion>2017</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>A Brand New Day</cancion>
+                <artista>j-hope y Zara Larsson</artista>
+                <anioColaboracion>2019</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Friends</cancion>
+                <artista>Jimin</artista>
+                <anioColaboracion>2020</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Snow Flower</cancion>
+                <artista>Peakboy</artista>
+                <anioColaboracion>2020</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>wherever u r</cancion>
+                <artista>UMI</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Winter Ahead</cancion>
+                <artista>Park Hyo Shin</artista>
+                <anioColaboracion>2024</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>White Christmas</cancion>
+                <artista>Bing Crosby</artista>
+                <anioColaboracion>2024</anioColaboracion>
+            </colaboracion>
+
+        </colaboraciones>
+
+    </datosIntegrante>
+</registro>
+   
+<registro id="7">
+    <tipo>Integrante</tipo>
+    <nombre>Jung Kook</nombre>
+    <anio>2013</anio>
+
+    <descripcion>
+        Vocalista principal de BTS, bailarín y compositor. Su nombre real es Jeon Jungkook. Es reconocido por su versatilidad vocal y su trayectoria como solista.
+    </descripcion>
+
+    <datosIntegrante>
+
+        <nombreReal>Jeon Jungkook</nombreReal>
+
+        <fechaNacimiento>1 de septiembre de 1997</fechaNacimiento>
+
+        <lugarNacimiento>Busan, Corea del Sur.</lugarNacimiento>
+
+        <nacionalidad>Surcoreana</nacionalidad>
+
+        <ocupacion>Cantante, bailarín, compositor y productor musical.</ocupacion>
+
+        <biografia>
+            Jeon Jungkook, conocido artísticamente como Jung Kook, es un cantante, bailarín y compositor surcoreano. Nació el 1 de septiembre de 1997 en Busan, Corea del Sur.
+
+            Desde joven mostró interés por la música y el baile. Después de participar en una audición televisiva, recibió propuestas de diferentes compañías de entretenimiento y finalmente se incorporó a Big Hit Entertainment.
+
+            Debutó como integrante de BTS el 13 de junio de 2013. Dentro del grupo se desempeña principalmente como vocalista y también participa en el baile y en la producción musical.
+
+            A lo largo de su trayectoria con BTS interpretó canciones individuales como Begin, Euphoria y My Time, que muestran diferentes etapas de su desarrollo artístico.
+
+            También publicó canciones individuales como Still With You y My You, en las que exploró sonidos más personales e introspectivos.
+
+            En 2022 interpretó Dreamers, canción perteneciente a la banda sonora oficial de la Copa Mundial de la FIFA de Qatar. Ese mismo año colaboró con Charlie Puth en Left and Right y publicó Stay Alive, producida por SUGA.
+
+            En julio de 2023 inició oficialmente su carrera solista con Seven, canción en colaboración con Latto. Posteriormente publicó 3D junto a Jack Harlow y su primer álbum de estudio individual, GOLDEN, el 3 de noviembre de 2023.
+
+            En 2024 lanzó Never Let Go, una canción dedicada a sus seguidores. Su trayectoria individual se caracteriza por la exploración de estilos como el pop, R&amp;B, dance pop y otros sonidos contemporáneos.
+        </biografia>
+
+        <discografiaSolista>
+
+            <lanzamiento>
+                <nombreLanzamiento>Still With You</nombreLanzamiento>
+                <anioLanzamiento>2020</anioLanzamiento>
+                <tipoLanzamiento>Canción individual</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 5 de junio de 2020 a través de SoundCloud. Jung Kook participó en su composición y producción. Presenta una atmósfera R&amp;B y una interpretación vocal íntima.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Stay Alive</nombreLanzamiento>
+                <anioLanzamiento>2022</anioLanzamiento>
+                <tipoLanzamiento>Banda sonora original (OST)</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción interpretada por Jung Kook y producida por SUGA. Fue publicada el 11 de febrero de 2022 como parte de la banda sonora del webtoon 7FATES: CHAKHO.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>My You</nombreLanzamiento>
+                <anioLanzamiento>2022</anioLanzamiento>
+                <tipoLanzamiento>Canción individual</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 13 de junio de 2022 como parte de la celebración del aniversario de BTS. Es una composición dedicada a ARMY y expresa agradecimiento y cariño hacia sus seguidores.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Dreamers</nombreLanzamiento>
+                <anioLanzamiento>2022</anioLanzamiento>
+                <tipoLanzamiento>Sencillo / banda sonora</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 20 de noviembre de 2022 para la banda sonora oficial de la Copa Mundial de la FIFA Qatar 2022. Cuenta con la participación del cantante catarí Fahad Al Kubaisi.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Seven</nombreLanzamiento>
+                <anioLanzamiento>2023</anioLanzamiento>
+                <tipoLanzamiento>Sencillo digital individual</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Sencillo publicado el 14 de julio de 2023 con la participación de la rapera Latto. Combina sonidos pop y UK garage y representa el debut oficial de Jung Kook como solista.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>3D</nombreLanzamiento>
+                <anioLanzamiento>2023</anioLanzamiento>
+                <tipoLanzamiento>Sencillo digital individual</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Sencillo publicado el 29 de septiembre de 2023 con la participación del rapero Jack Harlow. Presenta influencias de pop y R&amp;B con una propuesta musical de inspiración retro.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>GOLDEN</nombreLanzamiento>
+                <anioLanzamiento>2023</anioLanzamiento>
+                <tipoLanzamiento>Primer álbum de estudio individual</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Primer álbum de estudio de Jung Kook, publicado el 3 de noviembre de 2023. Contiene 11 pistas y reúne diferentes estilos musicales, entre ellos pop, R&amp;B y dance. Incluye colaboraciones con Latto, Jack Harlow, Major Lazer y DJ Snake.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+            <lanzamiento>
+                <nombreLanzamiento>Never Let Go</nombreLanzamiento>
+                <anioLanzamiento>2024</anioLanzamiento>
+                <tipoLanzamiento>Sencillo digital</tipoLanzamiento>
+                <descripcionLanzamiento>
+                    Canción publicada el 7 de junio de 2024 como parte de FESTA, la celebración del aniversario de BTS. Está dedicada a ARMY y transmite un mensaje de conexión y agradecimiento.
+                </descripcionLanzamiento>
+            </lanzamiento>
+
+        </discografiaSolista>
+
+        <colaboraciones>
+
+            <colaboracion>
+                <cancion>Left and Right</cancion>
+                <artista>Charlie Puth</artista>
+                <anioColaboracion>2022</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Dreamers</cancion>
+                <artista>Fahad Al Kubaisi</artista>
+                <anioColaboracion>2022</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Seven</cancion>
+                <artista>Latto</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>3D</cancion>
+                <artista>Jack Harlow</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Too Much</cancion>
+                <artista>The Kid LAROI y Central Cee</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Closer to You</cancion>
+                <artista>Major Lazer</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+            <colaboracion>
+                <cancion>Please Don't Change</cancion>
+                <artista>DJ Snake</artista>
+                <anioColaboracion>2023</anioColaboracion>
+            </colaboracion>
+
+        </colaboraciones>
+
+    </datosIntegrante>
+</registro>
+
+    <!-- ================================= -->
+    <!-- DISCOGRAFÍA Y LANZAMIENTOS        -->
+    <!-- ================================= -->
+
+    
+<registro id="8">
+
+    <tipo>Álbum</tipo>
+    <nombre>2 COOL 4 SKOOL</nombre>
+    <anio>2013</anio>
+
+    <descripcion>
+        Álbum debut de BTS, publicado el 12 de junio de 2013.
+        Este single album presenta la identidad inicial del grupo
+        mediante una propuesta musical centrada en el hip-hop.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>12 de junio de 2013</fechaLanzamiento>
+
+        <tipoAlbum>Single Album</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>7</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>Intro : 2 COOL 4 SKOOL (Feat. DJ Friz)</tituloCancion>
+                <duracion>1:03</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>We are bulletproof PT.2</tituloCancion>
+                <duracion>3:45</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>Skit : Circle room talk</tituloCancion>
+                <duracion>2:11</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>No More Dream</tituloCancion>
+                <duracion>3:42</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>Interlude</tituloCancion>
+                <duracion>0:52</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>Like</tituloCancion>
+                <duracion>3:51</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>Outro : Circle room cypher</tituloCancion>
+                <duracion>5:21</duracion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+
+<registro id="9">
+
+    <tipo>Álbum</tipo>
+    <nombre>O!RUL8,2?</nombre>
+    <anio>2013</anio>
+
+    <descripcion>
+        Primer miniálbum de BTS, publicado el 11 de septiembre de 2013.
+        El lanzamiento aborda temas relacionados con la juventud,
+        los sueños y las expectativas que la sociedad impone.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>11 de septiembre de 2013</fechaLanzamiento>
+
+        <tipoAlbum>Mini Album (EP)</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>10</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>INTRO : O!RUL8,2?</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>N.O</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>We On</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>Skit : R U Happy Now?</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>If I Ruled The World</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>Coffee</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>BTS Cypher PT.1</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>진격의 방탄 (Attack on Bangtan)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>팔도강산 (Paldogangsan)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>10</numero>
+                <tituloCancion>OUTRO : LUV IN SKOOL</tituloCancion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+ 
+<registro id="10">
+
+    <tipo>Álbum</tipo>
+    <nombre>Skool Luv Affair</nombre>
+    <anio>2014</anio>
+
+    <descripcion>
+        Segundo miniálbum de BTS, publicado el 12 de febrero de 2014.
+        Este lanzamiento representa el cierre de la trilogía escolar
+        del grupo y explora el amor y las experiencias de la juventud.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>12 de febrero de 2014</fechaLanzamiento>
+
+        <tipoAlbum>Mini Album (EP)</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>10</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>Intro: Skool Luv Affair</tituloCancion>
+                <duracion>2:58</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>Boy In Luv</tituloCancion>
+                <duracion>3:50</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>Skit: Soulmate</tituloCancion>
+                <duracion>1:32</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>Where Did You Come From</tituloCancion>
+                <duracion>4:00</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>Just One Day</tituloCancion>
+                <duracion>4:00</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>Tomorrow</tituloCancion>
+                <duracion>4:22</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>BTS Cypher Pt. 2: Triptych</tituloCancion>
+                <duracion>4:48</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>Spine Breaker</tituloCancion>
+                <duracion>3:59</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>JUMP</tituloCancion>
+                <duracion>3:57</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>10</numero>
+                <tituloCancion>Outro: Propose</tituloCancion>
+                <duracion>2:03</duracion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+
+<registro id="11">
+
+    <tipo>Álbum</tipo>
+    <nombre>Dark &amp; Wild</nombre>
+    <anio>2014</anio>
+
+    <descripcion>
+        Primer álbum de estudio de BTS, publicado el 20 de agosto
+        de 2014. Presenta una propuesta musical con influencias
+        del hip-hop y aborda distintas experiencias relacionadas
+        con el amor y la juventud.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>20 de agosto de 2014</fechaLanzamiento>
+
+        <tipoAlbum>Álbum de estudio</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>14</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>Intro: What Am I to You</tituloCancion>
+                <duracion>2:45</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>Danger</tituloCancion>
+                <duracion>2:45</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>War of Hormone</tituloCancion>
+                <duracion>4:26</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>Hip Hop Phile</tituloCancion>
+                <duracion>4:17</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>Let Me Know</tituloCancion>
+                <duracion>4:15</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>Rain</tituloCancion>
+                <duracion>4:25</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>BTS Cypher PT.3: KILLER (Feat. Supreme Boi)</tituloCancion>
+                <duracion>4:28</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>Interlude: What Are You Doing Now</tituloCancion>
+                <duracion>0:42</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>Could You Turn Off Your Cell Phone</tituloCancion>
+                <duracion>3:54</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>10</numero>
+                <tituloCancion>Embarrassed</tituloCancion>
+                <duracion>4:02</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>11</numero>
+                <tituloCancion>24/7=heaven</tituloCancion>
+                <duracion>3:36</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>12</numero>
+                <tituloCancion>Look Here</tituloCancion>
+                <duracion>3:39</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>13</numero>
+                <tituloCancion>So 4 More</tituloCancion>
+                <duracion>3:55</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>14</numero>
+                <tituloCancion>Outro: Do You Think It Makes Sense?</tituloCancion>
+                <duracion>2:53</duracion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+    
+<registro id="12">
+
+    <tipo>Álbum</tipo>
+    <nombre>The Most Beautiful Moment in Life: Young Forever</nombre>
+    <anio>2016</anio>
+
+    <descripcion>
+        Álbum especial de BTS publicado el 2 de mayo de 2016.
+        Representa el capítulo final de la serie The Most Beautiful
+        Moment in Life e incluye canciones de sus dos lanzamientos
+        anteriores, nuevas canciones y diferentes remixes.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>2 de mayo de 2016</fechaLanzamiento>
+
+        <tipoAlbum>Special Album</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>23</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>[DISCO 1] INTRO : The Most Beautiful Moment in Life</tituloCancion>
+                <duracion>2:03</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>[DISCO 1] I NEED U</tituloCancion>
+                <duracion>3:31</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>[DISCO 1] Hold Me Tight</tituloCancion>
+                <duracion>4:35</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>[DISCO 1] Autumn Leaves</tituloCancion>
+                <duracion>4:28</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>[DISCO 1] Butterfly (Prologue Mix)</tituloCancion>
+                <duracion>4:55</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>[DISCO 1] RUN</tituloCancion>
+                <duracion>3:57</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>[DISCO 1] Ma City</tituloCancion>
+                <duracion>4:18</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>[DISCO 1] Silver Spoon</tituloCancion>
+                <duracion>3:54</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>[DISCO 1] DOPE</tituloCancion>
+                <duracion>4:00</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>10</numero>
+                <tituloCancion>[DISCO 1] Burning Up (FIRE)</tituloCancion>
+                <duracion>3:23</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>11</numero>
+                <tituloCancion>[DISCO 1] Save ME</tituloCancion>
+                <duracion>3:16</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>12</numero>
+                <tituloCancion>[DISCO 1] EPILOGUE : Young Forever</tituloCancion>
+                <duracion>2:51</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>13</numero>
+                <tituloCancion>[DISCO 2] Converse High</tituloCancion>
+                <duracion>3:29</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>14</numero>
+                <tituloCancion>[DISCO 2] Moving On</tituloCancion>
+                <duracion>4:52</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>15</numero>
+                <tituloCancion>[DISCO 2] Whalien 52</tituloCancion>
+                <duracion>4:04</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>16</numero>
+                <tituloCancion>[DISCO 2] Butterfly</tituloCancion>
+                <duracion>4:00</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>17</numero>
+                <tituloCancion>[DISCO 2] House of Cards (Full Length Edition)</tituloCancion>
+                <duracion>3:46</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>18</numero>
+                <tituloCancion>[DISCO 2] Love Is Not Over (Full Length Edition)</tituloCancion>
+                <duracion>3:41</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>19</numero>
+                <tituloCancion>[DISCO 2] I NEED U (Urban Mix)</tituloCancion>
+                <duracion>3:35</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>20</numero>
+                <tituloCancion>[DISCO 2] I NEED U (Remix)</tituloCancion>
+                <duracion>3:43</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>21</numero>
+                <tituloCancion>[DISCO 2] RUN (Ballad Mix)</tituloCancion>
+                <duracion>4:17</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>22</numero>
+                <tituloCancion>[DISCO 2] RUN (Alternative Mix)</tituloCancion>
+                <duracion>3:56</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>23</numero>
+                <tituloCancion>[DISCO 2] Butterfly (Alternative Mix)</tituloCancion>
+                <duracion>4:01</duracion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+   
+<registro id="13">
+
+    <tipo>Álbum</tipo>
+    <nombre>Wings</nombre>
+    <anio>2016</anio>
+
+    <descripcion>
+        Segundo álbum de estudio de BTS, publicado el 10 de octubre
+        de 2016. Explora temas como la tentación, el crecimiento
+        personal y las decisiones que acompañan el paso hacia
+        la madurez. Incluye una canción individual de cada integrante.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>10 de octubre de 2016</fechaLanzamiento>
+
+        <tipoAlbum>Álbum de estudio</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>15</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>Intro : Boy Meets Evil</tituloCancion>
+                <duracion>2:02</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>Blood Sweat &amp; Tears</tituloCancion>
+                <duracion>3:33</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>Begin</tituloCancion>
+                <duracion>3:37</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>Lie</tituloCancion>
+                <duracion>3:37</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>Stigma</tituloCancion>
+                <duracion>3:39</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>First Love</tituloCancion>
+                <duracion>3:04</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>Reflection</tituloCancion>
+                <duracion>3:56</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>MAMA</tituloCancion>
+                <duracion>3:35</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>Awake</tituloCancion>
+                <duracion>3:35</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>10</numero>
+                <tituloCancion>Lost</tituloCancion>
+                <duracion>4:01</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>11</numero>
+                <tituloCancion>BTS Cypher 4</tituloCancion>
+                <duracion>4:52</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>12</numero>
+                <tituloCancion>Am I Wrong</tituloCancion>
+                <duracion>3:33</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>13</numero>
+                <tituloCancion>21st Century Girl</tituloCancion>
+                <duracion>3:15</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>14</numero>
+                <tituloCancion>2! 3!</tituloCancion>
+                <duracion>4:38</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>15</numero>
+                <tituloCancion>Interlude : Wings</tituloCancion>
+                <duracion>2:23</duracion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+    
+<registro id="14">
+
+    <tipo>Álbum</tipo>
+    <nombre>Love Yourself: Tear</nombre>
+    <anio>2018</anio>
+
+    <descripcion>
+        Tercer álbum de estudio de BTS, publicado el 18 de mayo
+        de 2018. Es la segunda entrega de la serie LOVE YOURSELF
+        y aborda el dolor, la separación y las emociones que
+        acompañan una relación que llega a su fin.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>18 de mayo de 2018</fechaLanzamiento>
+
+        <tipoAlbum>Álbum de estudio</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>11</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>Intro: Singularity</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>FAKE LOVE</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>The Truth Untold (Feat. Steve Aoki)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>134340</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>Paradise</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>Love Maze</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>Magic Shop</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>Airplane pt.2</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>Anpanman</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>10</numero>
+                <tituloCancion>So What</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>11</numero>
+                <tituloCancion>Outro: Tear</tituloCancion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+  
+<registro id="15">
+
+    <tipo>Álbum</tipo>
+    <nombre>Love Yourself: Answer</nombre>
+    <anio>2018</anio>
+
+    <descripcion>
+        Álbum recopilatorio de BTS, publicado el 24 de agosto
+        de 2018. Es la tercera y última entrega de la serie
+        LOVE YOURSELF. Reúne canciones de los álbumes anteriores,
+        nuevas composiciones y versiones alternativas, concluyendo
+        la narrativa musical de esta trilogía.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>24 de agosto de 2018</fechaLanzamiento>
+
+        <tipoAlbum>Repackage Album</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>25</numeroCanciones>
+
+        <canciones>
+
+            <!-- DISCO A -->
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>[DISCO A] Euphoria</tituloCancion>
+                <duracion>3:49</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>[DISCO A] Trivia 起 : Just Dance</tituloCancion>
+                <duracion>3:45</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>[DISCO A] Serendipity (Full Length Edition)</tituloCancion>
+                <duracion>4:37</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>[DISCO A] DNA</tituloCancion>
+                <duracion>3:43</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>[DISCO A] Dimple</tituloCancion>
+                <duracion>3:16</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>[DISCO A] Trivia 承 : Love</tituloCancion>
+                <duracion>3:46</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>[DISCO A] Her</tituloCancion>
+                <duracion>3:49</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>[DISCO A] Singularity</tituloCancion>
+                <duracion>3:17</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>[DISCO A] FAKE LOVE</tituloCancion>
+                <duracion>4:02</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>10</numero>
+                <tituloCancion>[DISCO A] The Truth Untold (Feat. Steve Aoki)</tituloCancion>
+                <duracion>4:06</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>11</numero>
+                <tituloCancion>[DISCO A] Trivia 轉 : Seesaw</tituloCancion>
+                <duracion>4:06</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>12</numero>
+                <tituloCancion>[DISCO A] Tear</tituloCancion>
+                <duracion>4:45</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>13</numero>
+                <tituloCancion>[DISCO A] Epiphany</tituloCancion>
+                <duracion>4:00</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>14</numero>
+                <tituloCancion>[DISCO A] I'm Fine</tituloCancion>
+                <duracion>4:00</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>15</numero>
+                <tituloCancion>[DISCO A] IDOL</tituloCancion>
+                <duracion>3:43</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>16</numero>
+                <tituloCancion>[DISCO A] Answer : Love Myself</tituloCancion>
+                <duracion>4:11</duracion>
+            </cancionAlbum>
+
+            <!-- DISCO B -->
+
+            <cancionAlbum>
+                <numero>17</numero>
+                <tituloCancion>[DISCO B] Magic Shop</tituloCancion>
+                <duracion>4:36</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>18</numero>
+                <tituloCancion>[DISCO B] Best Of Me</tituloCancion>
+                <duracion>3:46</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>19</numero>
+                <tituloCancion>[DISCO B] Airplane pt.2</tituloCancion>
+                <duracion>3:39</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>20</numero>
+                <tituloCancion>[DISCO B] Go Go</tituloCancion>
+                <duracion>3:55</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>21</numero>
+                <tituloCancion>[DISCO B] Anpanman</tituloCancion>
+                <duracion>3:54</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>22</numero>
+                <tituloCancion>[DISCO B] MIC Drop</tituloCancion>
+                <duracion>3:57</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>23</numero>
+                <tituloCancion>[DISCO B] DNA (Pedal 2 LA Mix)</tituloCancion>
+                <duracion>4:07</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>24</numero>
+                <tituloCancion>[DISCO B] FAKE LOVE (Rocking Vibe Mix)</tituloCancion>
+                <duracion>3:58</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>25</numero>
+                <tituloCancion>[DISCO B] MIC Drop (Steve Aoki Remix) (Full Length Edition)</tituloCancion>
+                <duracion>5:08</duracion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+
+<registro id="16">
+
+    <tipo>Álbum</tipo>
+    <nombre>Love Yourself: Her</nombre>
+    <anio>2017</anio>
+
+    <descripcion>
+        Quinto miniálbum de BTS, publicado el 18 de septiembre
+        de 2017. Es el primer lanzamiento de la serie LOVE YOURSELF
+        y presenta distintas emociones relacionadas con el amor,
+        el descubrimiento personal y el crecimiento.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>18 de septiembre de 2017</fechaLanzamiento>
+
+        <tipoAlbum>Mini Album (EP)</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>9</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>Intro: Serendipity</tituloCancion>
+                <duracion>2:19</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>DNA</tituloCancion>
+                <duracion>3:43</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>Best of Me</tituloCancion>
+                <duracion>3:46</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>Dimple</tituloCancion>
+                <duracion>3:16</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>Pied Piper</tituloCancion>
+                <duracion>4:05</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>Skit: Billboard Music Awards Speech</tituloCancion>
+                <duracion>1:43</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>MIC Drop</tituloCancion>
+                <duracion>3:57</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>Go Go</tituloCancion>
+                <duracion>3:55</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>Outro: Her</tituloCancion>
+                <duracion>3:49</duracion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+    
+<registro id="17">
+
+    <tipo>Álbum</tipo>
+    <nombre>Map of the Soul: Persona</nombre>
+    <anio>2019</anio>
+
+    <descripcion>
+        Sexto miniálbum de BTS, publicado el 12 de abril de 2019.
+        Es el primer lanzamiento de la serie MAP OF THE SOUL
+        y explora la identidad, el autoconocimiento y la relación
+        del grupo con las personas que han acompañado su trayectoria.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>12 de abril de 2019</fechaLanzamiento>
+
+        <tipoAlbum>Mini Album (EP)</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>7</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>Intro : Persona</tituloCancion>
+                <duracion>2:54</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>Boy With Luv (Feat. Halsey)</tituloCancion>
+                <duracion>3:49</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>Mikrokosmos</tituloCancion>
+                <duracion>3:46</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>Make It Right</tituloCancion>
+                <duracion>3:42</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>HOME</tituloCancion>
+                <duracion>4:00</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>Jamais Vu</tituloCancion>
+                <duracion>3:46</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>Dionysus</tituloCancion>
+                <duracion>4:08</duracion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+    
+<registro id="18">
+
+    <tipo>Álbum</tipo>
+
+    <nombre>Map of the Soul: 7</nombre>
+
+    <anio>2020</anio>
+
+    <descripcion>
+        Cuarto álbum de estudio de BTS, publicado el 21 de febrero de 2020.
+        Es la continuación de MAP OF THE SOUL: PERSONA y representa
+        una reflexión sobre la identidad, el crecimiento personal,
+        las experiencias del grupo y la aceptación de todas las partes
+        de uno mismo.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>21 de febrero de 2020</fechaLanzamiento>
+
+        <tipoAlbum>Álbum de estudio</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>19</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>Intro : Persona</tituloCancion>
+                <duracion>2:54</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>Boy With Luv (Feat. Halsey)</tituloCancion>
+                <duracion>3:49</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>Make It Right</tituloCancion>
+                <duracion>3:42</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>Jamais Vu</tituloCancion>
+                <duracion>3:46</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>Dionysus</tituloCancion>
+                <duracion>4:08</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>Interlude : Shadow</tituloCancion>
+                <duracion>4:20</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>Black Swan</tituloCancion>
+                <duracion>3:18</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>Filter</tituloCancion>
+                <duracion>3:00</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>My Time</tituloCancion>
+                <duracion>3:54</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>10</numero>
+                <tituloCancion>Louder than bombs</tituloCancion>
+                <duracion>3:37</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>11</numero>
+                <tituloCancion>ON</tituloCancion>
+                <duracion>4:06</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>12</numero>
+                <tituloCancion>UGH!</tituloCancion>
+                <duracion>3:45</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>13</numero>
+                <tituloCancion>00:00 (Zero O'Clock)</tituloCancion>
+                <duracion>4:10</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>14</numero>
+                <tituloCancion>Inner Child</tituloCancion>
+                <duracion>3:53</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>15</numero>
+                <tituloCancion>Friends</tituloCancion>
+                <duracion>3:19</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>16</numero>
+                <tituloCancion>Moon</tituloCancion>
+                <duracion>3:29</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>17</numero>
+                <tituloCancion>Respect</tituloCancion>
+                <duracion>3:58</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>18</numero>
+                <tituloCancion>We are Bulletproof : the Eternal</tituloCancion>
+                <duracion>4:22</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>19</numero>
+                <tituloCancion>Outro : Ego</tituloCancion>
+                <duracion>3:16</duracion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+   
+<registro id="19">
+
+    <tipo>Álbum</tipo>
+
+    <nombre>BE</nombre>
+
+    <anio>2020</anio>
+
+    <descripcion>
+        Quinto álbum de estudio de BTS, publicado el 20 de noviembre
+        de 2020. Es un proyecto en el que los integrantes expresan
+        sus emociones, pensamientos y experiencias durante un periodo
+        de incertidumbre mundial. Su mensaje transmite esperanza,
+        cercanía y la importancia de seguir adelante.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>20 de noviembre de 2020</fechaLanzamiento>
+
+        <tipoAlbum>Álbum de estudio</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>8</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>Life Goes On</tituloCancion>
+                <duracion>3:27</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>Fly To My Room</tituloCancion>
+                <duracion>3:42</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>Blue &amp; Grey</tituloCancion>
+                <duracion>4:15</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>Skit</tituloCancion>
+                <duracion>3:00</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>Telepathy</tituloCancion>
+                <duracion>3:22</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>Dis-ease</tituloCancion>
+                <duracion>4:00</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>Stay</tituloCancion>
+                <duracion>3:25</duracion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>Dynamite</tituloCancion>
+                <duracion>3:19</duracion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+    
+<registro id="20">
+
+    <tipo>Álbum</tipo>
+
+    <nombre>Proof</nombre>
+
+    <anio>2022</anio>
+
+    <descripcion>
+        Álbum de antología de BTS, publicado el 10 de junio de 2022
+        para conmemorar el noveno aniversario del grupo. Reúne canciones
+        representativas de su trayectoria musical, temas solistas,
+        canciones de subunidades, versiones demo y tres canciones
+        inéditas que reflejan el pasado, presente y futuro de BTS.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>10 de junio de 2022</fechaLanzamiento>
+
+        <tipoAlbum>Álbum de antología</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>48</numeroCanciones>
+
+        <canciones>
+
+            <!-- CD 1 -->
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>[CD 1] Born Singer</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>[CD 1] No More Dream</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>[CD 1] N.O</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>[CD 1] Boy In Luv</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>[CD 1] Danger</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>[CD 1] I NEED U</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>[CD 1] RUN</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>[CD 1] FIRE</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>[CD 1] Blood Sweat &amp; Tears</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>10</numero>
+                <tituloCancion>[CD 1] Spring Day</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>11</numero>
+                <tituloCancion>[CD 1] DNA</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>12</numero>
+                <tituloCancion>[CD 1] FAKE LOVE</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>13</numero>
+                <tituloCancion>[CD 1] IDOL</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>14</numero>
+                <tituloCancion>[CD 1] Boy With Luv (Feat. Halsey)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>15</numero>
+                <tituloCancion>[CD 1] ON</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>16</numero>
+                <tituloCancion>[CD 1] Dynamite</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>17</numero>
+                <tituloCancion>[CD 1] Life Goes On</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>18</numero>
+                <tituloCancion>[CD 1] Butter</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>19</numero>
+                <tituloCancion>[CD 1] Yet To Come (The Most Beautiful Moment)</tituloCancion>
+            </cancionAlbum>
+
+            <!-- CD 2 -->
+
+            <cancionAlbum>
+                <numero>20</numero>
+                <tituloCancion>[CD 2] Run BTS</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>21</numero>
+                <tituloCancion>[CD 2] Intro : Persona</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>22</numero>
+                <tituloCancion>[CD 2] Stay</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>23</numero>
+                <tituloCancion>[CD 2] Moon</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>24</numero>
+                <tituloCancion>[CD 2] Jamais Vu</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>25</numero>
+                <tituloCancion>[CD 2] Trivia 轉 : Seesaw</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>26</numero>
+                <tituloCancion>[CD 2] BTS Cypher PT. 3 : KILLER (Feat. Supreme Boi)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>27</numero>
+                <tituloCancion>[CD 2] Outro : Ego</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>28</numero>
+                <tituloCancion>[CD 2] Her</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>29</numero>
+                <tituloCancion>[CD 2] Filter</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>30</numero>
+                <tituloCancion>[CD 2] Friends</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>31</numero>
+                <tituloCancion>[CD 2] Singularity</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>32</numero>
+                <tituloCancion>[CD 2] 00:00 (Zero O'Clock)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>33</numero>
+                <tituloCancion>[CD 2] Euphoria</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>34</numero>
+                <tituloCancion>[CD 2] Dimple</tituloCancion>
+            </cancionAlbum>
+
+            <!-- CD 3 -->
+
+            <cancionAlbum>
+                <numero>35</numero>
+                <tituloCancion>[CD 3] Jump (Demo Ver.)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>36</numero>
+                <tituloCancion>[CD 3] Young Love</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>37</numero>
+                <tituloCancion>[CD 3] Boy In Luv (Demo Ver.)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>38</numero>
+                <tituloCancion>[CD 3] Quotation Mark</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>39</numero>
+                <tituloCancion>[CD 3] I NEED U (Demo Ver.)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>40</numero>
+                <tituloCancion>[CD 3] Boyz with Fun (Demo Ver.)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>41</numero>
+                <tituloCancion>[CD 3] Tony Montana (with Jimin)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>42</numero>
+                <tituloCancion>[CD 3] Young Forever (RM Demo Ver.)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>43</numero>
+                <tituloCancion>[CD 3] Spring Day (V Demo Ver.)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>44</numero>
+                <tituloCancion>[CD 3] DNA (j-hope Demo Ver.)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>45</numero>
+                <tituloCancion>[CD 3] Epiphany (Jin Demo Ver.)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>46</numero>
+                <tituloCancion>[CD 3] Seesaw (Demo Ver.)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>47</numero>
+                <tituloCancion>[CD 3] Still With You (Acapella)</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>48</numero>
+                <tituloCancion>[CD 3] For Youth</tituloCancion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+    
+<registro id="21">
+
+    <tipo>Álbum</tipo>
+
+    <nombre>ARIRANG</nombre>
+
+    <anio>2026</anio>
+
+    <descripcion>
+        Quinto álbum de BTS, publicado el 20 de marzo de 2026.
+        Este lanzamiento representa el regreso del grupo después
+        de una pausa de aproximadamente tres años y nueve meses.
+        Inspirado en la identidad cultural coreana y en la canción
+        tradicional Arirang, reúne 14 canciones que expresan las
+        experiencias, emociones, raíces y evolución de los siete
+        integrantes.
+    </descripcion>
+
+    <datosAlbum>
+
+        <fechaLanzamiento>20 de marzo de 2026</fechaLanzamiento>
+
+        <tipoAlbum>Álbum de estudio</tipoAlbum>
+
+        <artistaPrincipal>BTS</artistaPrincipal>
+
+        <numeroCanciones>14</numeroCanciones>
+
+        <canciones>
+
+            <cancionAlbum>
+                <numero>1</numero>
+                <tituloCancion>Body to Body</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>2</numero>
+                <tituloCancion>Hooligan</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>3</numero>
+                <tituloCancion>Aliens</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>4</numero>
+                <tituloCancion>FYA</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>5</numero>
+                <tituloCancion>2.0</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>6</numero>
+                <tituloCancion>No. 29</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>7</numero>
+                <tituloCancion>SWIM</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>8</numero>
+                <tituloCancion>Merry Go Round</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>9</numero>
+                <tituloCancion>NORMAL</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>10</numero>
+                <tituloCancion>Like Animals</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>11</numero>
+                <tituloCancion>they don’t know ’bout us</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>12</numero>
+                <tituloCancion>One More Night</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>13</numero>
+                <tituloCancion>Please</tituloCancion>
+            </cancionAlbum>
+
+            <cancionAlbum>
+                <numero>14</numero>
+                <tituloCancion>Into the Sun</tituloCancion>
+            </cancionAlbum>
+
+        </canciones>
+
+    </datosAlbum>
+
+</registro>
+
+</catalogo>

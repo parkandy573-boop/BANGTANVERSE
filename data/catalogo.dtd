@@ -1,0 +1,96 @@
+<!-- ESTRUCTURA GENERAL DEL CATALOGO -->
+<!ELEMENT catalogo (registro+)>
+
+<!ELEMENT registro (tipo, nombre, anio, descripcion, (datosIntegrante | datosAlbum))>
+<!ATTLIST registro id CDATA #REQUIRED>
+
+<!-- DATOS GENERALES -->
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT anio (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+
+
+<!-- ================================= -->
+<!-- INFORMACION DE LOS INTEGRANTES    -->
+<!-- ================================= -->
+
+<!ELEMENT datosIntegrante (
+    nombreReal,
+    fechaNacimiento,
+    lugarNacimiento,
+    nacionalidad,
+    ocupacion,
+    biografia,
+    discografiaSolista,
+    colaboraciones
+)>
+
+<!ELEMENT nombreReal (#PCDATA)>
+<!ELEMENT fechaNacimiento (#PCDATA)>
+<!ELEMENT lugarNacimiento (#PCDATA)>
+<!ELEMENT nacionalidad (#PCDATA)>
+<!ELEMENT ocupacion (#PCDATA)>
+<!ELEMENT biografia (#PCDATA)>
+
+<!-- Discografia individual -->
+
+<!ELEMENT discografiaSolista (lanzamiento*)>
+
+<!ELEMENT lanzamiento (
+    nombreLanzamiento,
+    anioLanzamiento,
+    tipoLanzamiento,
+    descripcionLanzamiento
+)>
+
+<!ELEMENT nombreLanzamiento (#PCDATA)>
+<!ELEMENT anioLanzamiento (#PCDATA)>
+<!ELEMENT tipoLanzamiento (#PCDATA)>
+<!ELEMENT descripcionLanzamiento (#PCDATA)>
+
+<!-- Colaboraciones musicales -->
+
+<!ELEMENT colaboraciones (colaboracion*)>
+
+<!ELEMENT colaboracion (
+    cancion,
+    artista,
+    anioColaboracion
+)>
+
+<!ELEMENT cancion (#PCDATA)>
+<!ELEMENT artista (#PCDATA)>
+<!ELEMENT anioColaboracion (#PCDATA)>
+
+
+<!-- ================================= -->
+<!-- INFORMACION DE LOS ALBUMES        -->
+<!-- ================================= -->
+
+<!ELEMENT datosAlbum (
+    fechaLanzamiento,
+    tipoAlbum,
+    artistaPrincipal,
+    numeroCanciones,
+    canciones
+)>
+
+<!ELEMENT fechaLanzamiento (#PCDATA)>
+<!ELEMENT tipoAlbum (#PCDATA)>
+<!ELEMENT artistaPrincipal (#PCDATA)>
+<!ELEMENT numeroCanciones (#PCDATA)>
+
+<!-- Lista de canciones -->
+
+<!ELEMENT canciones (cancionAlbum*)>
+
+<!ELEMENT cancionAlbum (
+    numero,
+    tituloCancion,
+    duracion?
+)>
+
+<!ELEMENT numero (#PCDATA)>
+<!ELEMENT tituloCancion (#PCDATA)>
+<!ELEMENT duracion (#PCDATA)>
